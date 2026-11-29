@@ -999,3 +999,80 @@ pre {
 .form-feedback.success {
   color: #166534;
 }
+
+/* ===== KATALOG DATA JAVASCRIPT ===== */
+
+#produk-dinamis,
+#produk-unggulan {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  align-items: stretch;
+}
+
+#produk-dinamis .product-card,
+#produk-unggulan .product-card {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 20px;
+  margin: 0;
+  height: auto;
+  min-height: 0;
+}
+
+#produk-dinamis .product-card h3,
+#produk-unggulan .product-card h3 {
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+#produk-dinamis .product-category,
+#produk-unggulan .product-category {
+  margin-bottom: 10px;
+}
+
+#produk-dinamis .product-description,
+#produk-unggulan .product-description {
+  line-height: 1.6;
+}
+
+#produk-dinamis .product-price,
+#produk-unggulan .product-price {
+  font-weight: 700;
+}
+
+#produk-dinamis .product-stock,
+#produk-unggulan .product-stock {
+  margin-bottom: 0;
+}
+
+/* Tampilan tablet */
+@media (max-width: 900px) {
+  #produk-dinamis,
+  #produk-unggulan {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ===== Ukuran Foto Produk ===== */
+.product-image {
+  width: 100%;
+  max-width: 320px; /* batas lebar foto */
+  height: 180px;   /* tinggi foto */
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  margin: 0 auto 12px;
+  border-radius: 10px;
+}
+
+/* Tampilan HP */
+@media (max-width: 600px) {
+  .product-image {
+    width: 100%;
+    max-width: 100%;
+    height: 160px;
+  }
+}
+

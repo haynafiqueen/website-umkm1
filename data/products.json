@@ -1,0 +1,56 @@
+[
+  {
+    "id": "kopi-vanila-latte",
+    "name": "Kopi Vanila Latte",
+    "category": "Kopi",
+    "price": 20000,
+    "stock": 20,
+    "featured": true,
+    "description": "Paduan espresso premium dengan susu vanila yang creamy."
+  },
+  {
+    "id": "americano-arabica",
+    "name": "Americano Arabica",
+    "category": "Kopi",
+    "price": 25000,
+    "stock": 15,
+    "featured": false,
+    "description": "Diseduh dingin 13 jam, rasa arabica manis alami."
+  },
+  {
+    "id": "caramel-macchiato",
+    "name": "Caramel Macchiato",
+    "category": "Kopi",
+    "price": 27000,
+    "stock": 12,
+    "featured": false,
+    "description": "Manisnya caramel dan pahitnya espresso dalam satu cangkir."
+  },
+  {
+    "id": "lotus-latte",
+    "name": "Lotus Latte",
+    "category": "Kopi",
+    "price": 28000,
+    "stock": 4,
+    "featured": false,
+    "description": "Lotus latte yang manisnya pas, gurih, dan creamy."
+  },
+  {
+    "id": "paket-seduh",
+    "name": "Paket Seduh",
+    "category": "Bundling",
+    "price": 125000,
+    "stock": 10,
+    "featured": false,
+    "description": "Paket kopi pilihan untuk menikmati kopi bersama."
+  },
+  {
+    "id": "paket-dine-in",
+    "name": "Paket Dine In",
+    "category": "Bundling",
+    "price": 75000,
+    "stock": 8,
+    "featured": false,
+    "description": "Paket menu kopi untuk menikmati suasana kedai."
+  }
+]

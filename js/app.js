@@ -327,8 +327,7 @@ function buatKartuProduk(produk) {
       <p>${produk.deskripsi}</p>
 
       <p class="price">
-        ${
-          produk.diskonPersen > 0
+        ${produk.diskonPersen > 0
             ? `
               <del class="price-normal">
                 ${formatRupiah(produk.harga)}
